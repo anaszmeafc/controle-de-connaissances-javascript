@@ -20,7 +20,20 @@ function countDigits(n) {
   // Indications (optionnelles) :
   // - Cas limite : n = 0 doit retourner 1 (0 a 1 chiffre)
   // - Sinon : tant que n > 0, compter +1 et faire n = division entière de n par 10
+    if (n === 0) {
+    return 1;
+  }
+
+  let count = 0;
+
+  while (n > 0) {
+    count++;
+    n = Math.floor(n / 10); 
+  }
+
+  return count;
 }
+
 
 // --------------------
 // Tests (au moins 3)
