@@ -20,6 +20,7 @@ function isPalindrome(x) {
   //    reversed = reversed * 10 + lastDigit
   //    x = division entière de x par 10
   // - Comparer le nombre inversé à l'original
+  
 }
 
 // --------------------
